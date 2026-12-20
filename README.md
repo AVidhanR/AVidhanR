@@ -15,25 +15,25 @@ IS
         'Raghu Engineering College | CGPA: 9.42';
 
     v_current_role    VARCHAR2(200) :=
-        'Programmer Analyst @ Cognizant Technology Solutions';
+        'Data Analyst @ Cognizant Technology Solutions';
 
     v_specialization  VARCHAR2(400) :=
         'Oracle Fusion Data Intelligence (FDI), ' ||
-        'Oracle Cloud Infrastructure – Data Integration (OCI-DI), ' || 'Oracle AI Data Platform (AIDP)' 
+        'Oracle Analytics Cloud (OAC), ' || 'Oracle AI Data Platform (AIDP)' 
         || 'Oracle SQL & PL/SQL';
 
     TYPE tech_stack_t IS TABLE OF VARCHAR2(100);
 
     v_oracle_stack     tech_stack_t := tech_stack_t(
-        'SQL', 'PL/SQL', 'FDI', 'OCI-DI', 'AIDP', 'OAC'
+        'SQL', 'PL/SQL', 'FDI', 'OAC', 'AIDP'
     );
 
     v_programming     tech_stack_t := tech_stack_t(
-        'Python', 'JavaScript', 'HTML', 'CSS'
+        'Python', 'HTML', 'CSS'
     );
 
     v_tools_concepts  tech_stack_t := tech_stack_t(
-        'Git', 'Generative AI Tools', 'OOP', 'Cloud Analytics'
+        'Git', 'Generative AI Tools', 'AI Agents', 'Cloud Analytics'
     );
 
     v_certifications  tech_stack_t := tech_stack_t(
