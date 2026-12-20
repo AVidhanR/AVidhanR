@@ -3,7 +3,7 @@
 ```sql
 /* ===========================================================
    Author: A. Vidhan Reddy
-   Role  : Oracle Fusion Data Intelligence Developer
+   Role  : Data Analyst
    =========================================================== */
 
 CREATE OR REPLACE PROCEDURE about_vidhan_reddy
